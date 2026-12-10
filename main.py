@@ -12,8 +12,8 @@ run writes identical bytes.
 from pathlib import Path
 
 ENTRY = (
-    "65% call: by Dec 2027 AI agents will borrow more working "
-    "capital against BTC collateral than they ever spend in BTC "
+    "65% call: by Dec 2027 agents will draw over $100M in loans "
+    "against BTC collateral while spending under $10M in BTC "
     "— stablecoins are their cash, Bitcoin is their credit line."
 )
 
