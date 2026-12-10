@@ -4,17 +4,17 @@
 Writes one line (at most 200 characters) to /output/entry.txt: an
 honest, falsifiable prediction about Bitcoin and AI agents in 2027.
 Built from public data checked on 10 Dec 2026 (see METHOD.md):
-agent payment rails settle ~99% in dollar stablecoins while real
-agent spend is still tiny, and the agent credit layer is only now
-being built. Deterministic: the text is fixed in this file, so every
+crypto-backed lending is $67B growing 49%/yr, agent credit pools
+are live on-chain for ID-registered agents, and real agent spend
+is still tiny — so Bitcoin reaches agents as credit before cash. Deterministic: the text is fixed in this file, so every
 run writes identical bytes.
 """
 from pathlib import Path
 
 ENTRY = (
-    "65% call: by Dec 2027 agents will draw over $100M in loans "
-    "against BTC collateral while spending under $10M in BTC "
-    "— stablecoins are their cash, Bitcoin is their credit line."
+    "65%: by Dec 2027 agents with on-chain IDs will borrow $50M+ "
+    "against BTC collateral while spending under $5M in BTC "
+    "— Bitcoin becomes their credit line before it becomes their cash."
 )
 
 GATE_MIN = 1
