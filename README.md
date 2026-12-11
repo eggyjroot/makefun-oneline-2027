@@ -5,8 +5,11 @@
 [![reward](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/eggyjroot/makefun-oneline-2027/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
 
 One honest, falsifiable line about Bitcoin and AI agents in 2027:
-agents will spend stablecoins but borrow against Bitcoin — BTC as
-the credit line behind agent working capital.
+by Dec 2027, Turnkey or Fireblocks will ship a rolling-24h BTC
+signer cap that only the human owner can cut at once, while raises
+wait 24 hours and can be vetoed — so repeated small AI sends are
+counted cumulatively until the send that crosses the cap, here the
+rent money, is blocked.
 
 ## Run it
 

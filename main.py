@@ -4,25 +4,24 @@
 Writes one line (at most 200 characters) to /output/entry.txt: an
 honest, falsifiable prediction about Bitcoin and AI agents in 2027.
 Built from public data checked on 11 Dec 2026 (see METHOD.md): a
-rolling-24h BTC spending cap enforced inside the signing key, which
-only its human owner can cut instantly while raises wait 24 hours
-and can be vetoed — the asymmetric limit pattern whose primitives
-are all live (BitGo 48h policy locks, Zodiac delay queues with
-owner cancel, Fireblocks deny-before-threshold, Turnkey root
-quorum) but whose combination is not GA in any BTC signer yet.
-The scene is the Feb 2026 Lobstar Wilde incident ($310 asked,
-$441,788 sent, a 1,425x error) restaged honestly as two sends
-under the cap: the legitimate $310 goes out, the $441,788 attempt
-is blocked whole. Deterministic: the text is fixed in this file,
-so every run writes identical bytes.
+rolling-24h BTC signer cap enforced by the signing service. The
+human owner can cut the cap at once, while any raise waits 24
+hours and can be vetoed. Because the cap is cumulative across the
+rolling window, repeated small sends cannot evade it one by one:
+in the entry's 3 a.m. scene, nine $310 sends fit under the cap,
+and the tenth send — the rent money — crosses the rolling total
+and is blocked. The 50% probability is the calibrated chance that
+Turnkey or Fireblocks ships this owner-controlled combination by
+Dec 2027. Deterministic: the text is fixed in this file, so every
+run writes identical bytes.
 """
 from pathlib import Path
 
 ENTRY = (
-    "60%: by Dec 2027 Turnkey or Fireblocks ships a rolling-24h "
-    "BTC signing-key cap only its human owner cuts now; raises "
-    "wait 24h, owner can veto; an AI asked $310, sends $310, "
-    "tries $441,788: blocked."
+    "50%: by Dec 2027 Turnkey or Fireblocks ships a rolling-24h "
+    "BTC signer cap only its human owner cuts at once; raises "
+    "wait 24h, owner vetoes; 3 a.m. AI sends $310 nine times; "
+    "tenth, rent money: blocked."
 )
 
 GATE_MIN = 1

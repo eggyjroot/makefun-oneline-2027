@@ -3,11 +3,12 @@
 Rebuilt 11 Dec 2026 from public data, checked live that day:
 
 - The prediction: by Dec 2027, Turnkey or Fireblocks ships a
-  rolling-24h BTC spending cap enforced inside the signing key
-  itself. Only its human owner can cut the cap instantly; raises
-  wait 24 hours and the owner can veto them. The 60% is calibrated
-  for the OR of the two vendors (vendor research, 11 Dec 2026:
-  the 24h + owner-cancel variant puts the OR at ~60-64%).
+  rolling-24h BTC signer cap. Only its human owner can cut the
+  cap at once; raises wait 24 hours and the owner can veto them.
+  The 50% is the calibrated probability for the two-vendor OR:
+  fresh vendor research on 11 Dec 2026 put the honest two-vendor
+  chance near 45%, with the asymmetric owner-control combination
+  still absent from BTC signers generally available that day.
 - The asymmetric pattern (cut now, raise later) is assembled from
   primitives that are all live, but the combination is not GA in
   any BTC signer yet: BitGo locks all policies 48 hours after
@@ -20,19 +21,17 @@ Rebuilt 11 Dec 2026 from public data, checked live that day:
   On-chain BTC script cannot express a rolling velocity cap, so
   the cap has to live in the signer policy engine — exactly where
   Turnkey and Fireblocks sit.
-- The scene is the Feb 2026 Lobstar Wilde incident, the only
-  real-world case with a complete human-scale number pair: an AI
-  agent was asked for ~$310 (4 SOL for a man's tetanus
-  treatment) and sent tokens worth $441,788 — a 1,425x error
-  (CoinDesk, 23 Feb 2026). The agent was not tricked by an
-  attacker; it lost its wallet-state context after a session
-  crash, so the entry drops the word "tricked". Restaged under
-  the predicted cap as two honest sends: the asked-for $310 goes
-  out, the $441,788 attempt is blocked whole. A rolling cap
-  rejects the oversized send entirely rather than splitting it.
-- Field check, 11 Dec 2026: in a 531-text corpus of this event's
-  entries, signer, rolling, Turnkey, Fireblocks, signing key,
-  24h, delay, cancel, $310 and 441 all appear 0 times — the
-  cap-times-signer cell is empty. The closest rivals use
-  per-transaction thresholds, which cannot stop a sequence of
-  small sends the way a rolling window can.
+- The scene tests the feature that makes a rolling cap different
+  from a per-transaction threshold: cumulative enforcement. At
+  3 a.m., an AI makes nine separate $310 sends that fit within
+  the rolling 24-hour total. The tenth send would cross that
+  total, so the signer blocks it; the entry makes the human cost
+  concrete by identifying that tenth send as the rent money.
+  This is a mechanism proof, not a claim that nine is a universal
+  threshold: the crossing point depends on the owner's chosen cap.
+- Field check, 11 Dec 2026: in a fresh census of 1,389 rival
+  texts, no rival combined a rolling cap, a named signer vendor,
+  instant owner cuts, delayed and vetoable raises, cumulative
+  proof through repeated sends, and the $310 scene. The closest
+  rivals used a signer cap or signing keys without the full
+  asymmetric owner-control mechanism.
